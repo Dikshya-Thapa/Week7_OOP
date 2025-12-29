@@ -1,5 +1,5 @@
 package workshop7;
-
+//Getter methods added
 public class Student {
     private String name;
     private int age;
